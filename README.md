@@ -2,7 +2,7 @@
 
 # Hi, I'm Krupanidhi 👋
 
-### DevOps Engineer | Cloud · Automation · Reliability
+### Aspiring DevOps Engineer | Cloud · Automation · Reliability
 
 I’m passionate about making software delivery faster, infrastructure more dependable, and systems easier to operate.
 
@@ -33,6 +33,12 @@ I’m passionate about making software delivery faster, infrastructure more depe
   <img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" />
   <img alt="Grafana" src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" />
 </p>
+
+## Featured projects
+
+- [jenkins-terraform-ansible](https://github.com/CSKrupanidhi/jenkins-terraform-ansible): end-to-end pipeline with Jenkins, Terraform, Ansible and AWS EC2
+- [github-actions-masterclass](https://github.com/CSKrupanidhi/github-actions-masterclass): CI/CD workflows with GitHub Actions
+- [linux-logs-monitor](https://github.com/CSKrupanidhi/linux-logs-monitor): Linux log monitoring with shell scripts
 
 ## Let’s connect
 
